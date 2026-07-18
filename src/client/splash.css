@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0a0a1a;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.splash-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.road-bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  height: 100%;
+  background: #2a2a3d;
+  z-index: 0;
+}
+
+.lane-stripe {
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.3) 0px,
+    rgba(255,255,255,0.3) 40px,
+    transparent 40px,
+    transparent 240px
+  );
+  animation: scroll-stripe 2s linear infinite;
+}
+
+.stripe-1 { left: 33.33%; }
+.stripe-2 { left: 66.66%; }
+
+@keyframes scroll-stripe {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(240px); }
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background: rgba(10, 10, 26, 0.85);
+  border-radius: 16px;
+  width: 85%;
+  max-width: 320px;
+}
+
+.title-group {
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 900;
+  color: #fbbf24;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+.title-accent {
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #a1a1aa;
+  margin-top: 4px;
+}
+
+.stats {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  padding: 12px 20px;
+  background: rgba(26, 26, 46, 0.9);
+  border-radius: 10px;
+  border: 1px solid #333355;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-label {
+  font-size: 10px;
+  color: #6b7280;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 900;
+  color: #fbbf24;
+  margin-top: 2px;
+}
+
+.play-button {
+  background: #6d28d9;
+  color: #ffffff;
+  border: 2px solid #fbbf24;
+  border-radius: 12px;
+  padding: 14px 36px;
+  font-size: 18px;
+  font-weight: 900;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.play-button:hover,
+.play-button:active {
+  background: #7c3aed;
+}
+
+.greeting {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 12px;
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="splash.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, width=device-width, height=device-height, user-scalable=0" />
+    <title>Drive Safe</title>
+  </head>
+  <body class="app">
+    <div class="splash-container">
+      <div class="road-bg">
+        <div class="lane-stripe stripe-1"></div>
+        <div class="lane-stripe stripe-2"></div>
+      </div>
+      <div class="content">
+        <div class="title-group">
+          <h1 class="title">DRIVE <span class="title-accent">SAFE</span></h1>
+          <p class="subtitle">How long can you survive?</p>
+        </div>
+        <div class="stats" id="stats">
+          <div class="stat">
+            <span class="stat-label">BEST</span>
+            <span class="stat-value" id="best-score">—</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">TIER</span>
+            <span class="stat-value" id="tier">—</span>
+          </div>
+        </div>
+        <button class="play-button" id="start-button">🏎️ PLAY NOW</button>
+        <p class="greeting" id="greeting"></p>
+      </div>
+    </div>
+    <script type="module" src="splash.ts" defer></script>
+  </body>
+</html>
